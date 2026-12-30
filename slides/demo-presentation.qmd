@@ -49,7 +49,7 @@ Speaker notes go in a `::: {.notes}` block — press `S` while presenting to see
 ### Code side
 
 ```python
-# from lab-notebook: templates/python_script.py
+# from lab-notebook: utils/templates/python_script.py
 data = get(args)
 plot(data)
 plt.show()
